@@ -1,10 +1,9 @@
-- 👋 Hi, I'm Apichet.
-- 👀 Interested in data science
-- 🌱 I'm currently learning how to work with Web3 machines.
-- 💞️ I am looking for knowledge development
-- 📫 How to contact me -
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg">
+  <img alt="Juno — independent engineering and research, public GitHub statistics" src="./assets/profile-dark.svg" width="100%">
+</picture>
 
-<!---
-jackkyboy/jackkyboy is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[ORCID](https://orcid.org/0009-0003-1523-5355) · [Ashford Works](https://ashford-work.com)
+
+Research interests: mathematical optimization, machine learning, computational modeling, quantum computing, and software systems.
